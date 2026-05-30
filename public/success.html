@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Welcome to MathBot Pro!</title>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: 'DM Sans', sans-serif;
+    font-weight: 300;
+    background: #faf9f7;
+    color: #1a1825;
+    min-height: 100vh;
+    display: flex; align-items: center; justify-content: center;
+    padding: 2rem;
+  }
+  .card {
+    background: white;
+    border-radius: 24px;
+    border: 1px solid rgba(127,119,221,0.2);
+    padding: 3rem 2.5rem;
+    text-align: center;
+    max-width: 440px;
+    width: 100%;
+    box-shadow: 0 20px 60px rgba(83,74,183,0.1);
+  }
+  .check-circle {
+    width: 72px; height: 72px; border-radius: 50%;
+    background: #EEEDFE;
+    display: flex; align-items: center; justify-content: center;
+    font-size: 32px;
+    margin: 0 auto 1.5rem;
+    animation: pop 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275) both;
+  }
+  h1 {
+    font-family: 'Instrument Serif', serif;
+    font-size: 2.25rem;
+    letter-spacing: -0.02em;
+    margin-bottom: 0.75rem;
+  }
+  h1 em { font-style: italic; color: #534AB7; }
+  p { color: #4a4760; font-size: 1rem; line-height: 1.7; margin-bottom: 2rem; }
+  .perks {
+    list-style: none;
+    text-align: left;
+    background: #EEEDFE;
+    border-radius: 14px;
+    padding: 1.25rem 1.5rem;
+    margin-bottom: 2rem;
+    display: flex; flex-direction: column; gap: 0.625rem;
+  }
+  .perks li { font-size: 0.9rem; color: #3C3489; display: flex; align-items: center; gap: 8px; }
+  .perk-check { color: #534AB7; font-weight: 500; }
+  .btn {
+    display: inline-block;
+    padding: 0.875rem 2rem;
+    background: #3C3489;
+    color: white;
+    border-radius: 100px;
+    text-decoration: none;
+    font-size: 0.9375rem; font-weight: 500;
+    transition: background 0.2s, transform 0.15s;
+  }
+  .btn:hover { background: #26215C; transform: translateY(-2px); }
+  @keyframes pop {
+    from { transform: scale(0.5); opacity: 0; }
+    to { transform: scale(1); opacity: 1; }
+  }
+</style>
+</head>
+<body>
+  <div class="card">
+    <div class="check-circle">🎉</div>
+    <h1>Welcome to<br><em>MathBot Pro!</em></h1>
+    <p>Your subscription is active. You now have unlimited access to everything MathBot offers.</p>
+    <ul class="perks">
+      <li><span class="perk-check">✓</span> Unlimited questions — no daily cap</li>
+      <li><span class="perk-check">✓</span> Practice problem generator unlocked</li>
+      <li><span class="perk-check">✓</span> SAT &amp; ACT prep mode active</li>
+      <li><span class="perk-check">✓</span> Priority response speed</li>
+    </ul>
+    <a href="/" class="btn">Start tutoring →</a>
+  </div>
+</body>
+</html>
